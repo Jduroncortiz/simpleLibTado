@@ -16,6 +16,7 @@ Once done this, you should not need to worry anymore about the token expiration,
 
 4.- Use the scripts "get_ambient.py", "get_weather.py", "get_dashboard_data.py"... to get what you need.
 The script "auth_manager.py" is used in all the other files, and has an option to print debug info. To activate it, run any script adding this in front of the command:
+
 DEBUG_AUTH=1 python3 get_whateverYouRun.py
 
 5.- That's all.
