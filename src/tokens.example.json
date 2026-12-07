@@ -1,0 +1,10 @@
+{
+  "access_token": "YOUR_ACCESS_TOKEN",
+  "expires_in": 600,
+  "refresh_token": "YOUR_REFRESH_TOKEN",
+  "refresh_token_id": "YOUR_REFRESH_TOKEN_ID",
+  "scope": "offline_access",
+  "token_type": "Bearer",
+  "userId": "YOUR_USER_ID",
+  "expires_at": 0
+}
