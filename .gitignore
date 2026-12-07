@@ -1,0 +1,29 @@
+# Local OAuth tokens and runtime logs (never commit credentials)
+src/tokens.json
+tokens.json
+*.log
+
+# Local environment overrides
+.env
+.env.*
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Testing & packaging artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# IDE & OS metadata
+.idea/
+.vscode/
+.DS_Store
