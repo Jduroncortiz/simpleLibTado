@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "simpleLibTado"
-version = "0.2.0"
+version = "1.0.0"
 description = "Lightweight Python client and CLI tools for Tado Cloud API v2 using OAuth2 Device Flow with automatic refresh-token rotation"
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -14,7 +14,7 @@ authors = [
 ]
 keywords = ["tado", "oauth2", "device-flow", "iot", "smart-home", "climate"]
 classifiers = [
-  "Development Status :: 4 - Beta",
+  "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Developers",
   "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
