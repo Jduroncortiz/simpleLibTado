@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simpleLibTado"
+version = "1.0.0"
+description = "Lightweight Python client and CLI tools for Tado Cloud API v2 using OAuth2 Device Flow with automatic refresh-token rotation"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Javier Durón Cortiz", email = "jduroncortiz@gmail.com" },
+]
+keywords = ["tado", "oauth2", "device-flow", "iot", "smart-home", "climate"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Home Automation",
+]
+dependencies = [
+  "requests>=2.28.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Jduroncortiz/simpleLibTado"
+Repository = "https://github.com/Jduroncortiz/simpleLibTado"
+Issues = "https://github.com/Jduroncortiz/simpleLibTado/issues"
+
+[tool.setuptools]
+packages = ["src"]

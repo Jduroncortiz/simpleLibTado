@@ -29,7 +29,7 @@ git clone https://github.com/Jduroncortiz/simpleLibTado.git
 cd simpleLibTado
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install .
 ```
 
 ### 2. Authorize via Tado OAuth2 Device Flow
